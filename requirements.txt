@@ -1,0 +1,8 @@
+numpy
+pandas
+matplotlib
+tensorflow
+torch
+gym
+streamlit
+paho-mqtt
